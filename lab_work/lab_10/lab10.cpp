@@ -34,7 +34,6 @@ int main() {
             res[j] = new char[MAX_LEN];
             for (int k = 0; k < MAX_LEN; k++) {
                 res[j][k] = arr[i][k];
-                if (arr[i][k] == '\0') break;
             }
             j++;
         }

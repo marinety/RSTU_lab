@@ -46,10 +46,8 @@ int main() {
             for (int j = i + 1; j < word_count; j++) {
                 if (strcmp(words[i], words[j]) == 0) {
                     has_repeat = true;
-                    break;
                 }
             }
-            if (has_repeat) break;
         }
 
         if (!has_repeat && word_count > 0) {
